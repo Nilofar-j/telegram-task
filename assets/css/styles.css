@@ -1,0 +1,202 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: "vazir";
+    src: url("../fonts/vazir-font-v16.1.0/Vazir.woff");
+    font-style: normal;
+    font-weight: normal;
+}
+
+body {
+    font-family: "vazir";
+}
+
+.chat-page {
+    background-image: url("../image/nody-عکس-تصویر-زمینه-یاسین-1632238345.jpg");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    border-left: 1px solid #999999;
+}
+
+.chat-page .contact_name {
+    width: 100%;
+    background-color: #fff;
+    border-bottom: 1px solid #999999;
+    color: black;
+    font-weight: 600;
+}
+
+form.search_form {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    border-top: 1px solid #999999;
+}
+
+form.search_form input.search_input {
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+    outline: none;
+    border: none;
+    direction: ltr;
+    padding-inline: 13px;
+}
+
+form.search_form input.search_input::placeholder {
+    color: #999999;
+}
+
+form.search_form button.send_button {
+    border: none;
+    background-color: inherit;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 20px;
+    color: #0099ff;
+}
+
+
+/* list contacts */
+
+.list-contacts {
+    height: 100vh;
+}
+
+.list-contacts form.formSearch_contacts {
+    background-color: #e6e6e6;
+    border-radius: 20px;
+    width: 100%;
+    height: 35px;
+}
+
+.list-contacts form.formSearch_contacts input.search_contacts {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    text-align: left;
+    width: 100%;
+}
+
+.list-contacts form.formSearch_contacts input.search_contacts::placeholder {
+    color: #999999;
+    font-size: 13px;
+}
+
+.list-contacts form.formSearch_contacts img {
+    transform: translateX(20px);
+}
+
+i.bi-list {
+    color: #999999;
+    font-size: 25px;
+}
+
+div.scroll {
+    height: 90vh;
+    overflow-y: scroll;
+}
+
+div.scroll::-webkit-scrollbar {
+    display: none;
+}
+
+ul.list_contact li.contact {
+    padding: 5px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+ul.list_contact li.contact:hover {
+    background-color: #e6e6e6;
+}
+
+ul.list_contact li.contact.active {
+    background-color: #0099ff;
+}
+
+ul.list_contact li.contact span.contact_name {
+    font-size: .9rem;
+    color: black;
+    font-weight: 600;
+}
+
+ul.list_contact li.contact p.chat_contact {
+    font-size: .8rem;
+    color: #999999;
+    direction: ltr;
+    text-align: left;
+}
+
+ul.list_contact li.contact img.contact_image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+/* chats */
+div.chats div.contact_chats {
+    direction: ltr;
+}
+
+div.chats div.chats_me {
+    direction: rtl;
+}
+
+div.chats div.contact_chats p {
+    position: relative;
+    background-color: #e283c4;
+    color: #faeaf5;
+    border-radius: 10px;
+    padding: 10px;
+    width: 350px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    text-overflow: ellipsis;
+    height: 100px;
+    overflow: hidden;
+    margin: 0;
+}
+
+div.chats div.contact_chats p time,
+div.chats div.chats_me p time {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    color: #444;
+    font-size: .7rem;
+}
+div.chats div.chats_me p time{
+    direction: ltr;
+}
+div.chats div.chats_me p {
+    position: relative;
+    background-color: #faeaf5;
+    color: #e283c4;
+    border-radius: 10px;
+    padding: 10px;
+    width: 350px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    box-orient: vertical;
+    text-overflow: ellipsis;
+    height: 100px;
+    overflow: hidden;
+    margin-block: 10px;
+}
